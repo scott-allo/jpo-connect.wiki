@@ -1,4 +1,4 @@
-# Modèle Conceptuel de Données (MCD)
+# Modèle Logique de Données (MLD)
 
 ```mermaid
 erDiagram

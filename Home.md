@@ -1,3 +1,4 @@
+```mermaid
 erDiagram
 
 UTILISATEUR {
@@ -5,7 +6,7 @@ UTILISATEUR {
     varchar(255) email
     varchar(255) mot_de_passe
     varchar(100) nom
-    varchar(100) prenom
+    varchar100) prenom
     varchar(20) telephone
     timestamp date_inscription
     tinyint compte_actif
@@ -107,3 +108,5 @@ JPO ||--o{ NOTIFICATION : genere
 JPO }o--|| UTILISATEUR : cree_par
 
 COMMENTAIRE ||--o{ COMMENTAIRE : repond_a
+
+```
